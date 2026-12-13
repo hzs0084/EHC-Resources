@@ -19,6 +19,7 @@
 
 ### Tools:
 - [WhatsMyName Web](https://whatsmyname.app/) is an incredible way to find someone if you know their username or have their username from a platform.
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [OSINT Framework](https://osintframework.com/) helps you visualize the OSINT process and how to build a profile on someone.
 - [Sourcing Games](https://sourcing.games/) is a great site for practicing OSINT skills with CTF-esc challenges and puzzles.
 - [Censys](https://search.censys.io/) allows you to view the IP, ports, and services that are open for a given website; also allows you to see the vulnerabilities of that website.
